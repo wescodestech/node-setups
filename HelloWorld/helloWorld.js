@@ -1,15 +1,17 @@
-module.exports = {
-    helloWorld: function (input) {
-        return input.toUpperCase();
-    },
-    testClass: class {
-        constructor(var1, var2) {
-            this.var1 = var1;
-            this.var2 = var2;
-        }
+function helloWorld(input) {
+    return input.toUpperCase();
+}
 
-        get concat() {
-            return `${this.var1} ${this.var2}`;
-        }
+class testClass {
+    constructor(var1, var2) {
+        this.var1 = var1;
+        this.var2 = var2;
     }
-};
+
+    concat() {
+        return `${this.var1} ${this.var2}`;
+    }
+}
+
+module.exports.helloWorld = helloWorld;
+module.exports.testClass = testClass;
