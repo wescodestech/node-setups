@@ -1,10 +1,10 @@
-import {helloWorld} from "./helloWorld";
+const hw = require("./helloWorld");
 
 describe("Hello World Tests", () => {
-    test ("Returns Uppercase", () => {
+    test("Returns Uppercase", () => {
         var input = "my test string";
-        var expected = "MY TEST STRING"
+        var expected = "MY TEST STRING";
 
-        expect(helloWorld(input)).toEqual(expected)
-    })
-})
+        expect(hw.helloWorld(input)).toEqual(expected);
+    });
+});
