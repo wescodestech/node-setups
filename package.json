@@ -1,16 +1,14 @@
 {
-    "name": "enviornmentsetup",
+    "name": "interview",
     "version": "1.0.0",
     "description": "Testing NodeJS Enviornment Setup",
-    "main": "index.js",
     "scripts": {
-        "start": "node --es-module-specifier-resolution=node start.js",
+        "start:tictactoe": "node --es-module-specifier-resolution=node ticTacToeStart.js",
+        "start:helloworld": "node --es-module-specifier-resolution=node start.js",
         "start:server": "node server.js",
-        "test": "jest",
-        "dev": "nodemon — exec babel-node index.js"
+        "test": "jest --watch"
     },
     "author": "Wes Howell",
-    "license": "MIT",
     "devDependencies": {
         "axios": "^0.21.1",
         "jest": "^26.6.3",
