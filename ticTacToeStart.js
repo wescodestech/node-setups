@@ -19,7 +19,7 @@ async function run() {
     console.log("Welcome! Here is your board:\n");
     console.log(game.boardToString());
 
-    while (1) {
+    while (!game.isGameWon() && !game.isBoardFull()) {
         // let first player make a move
         let currentPlayer = game.getCurrentPlayer();
         let move = await promptUser(
@@ -27,6 +27,12 @@ async function run() {
         );
         game.inputMove(move);
         console.log(game.boardToString());
+
+        if (game.isGameWon()) {
+            console.log(`${currentPlayer.name} WINS!`);
+        } else if (game.isBoardFull()) {
+            console.log(`No Winner!`);
+        }
     }
 
     rl.close();
