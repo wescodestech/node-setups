@@ -6,6 +6,7 @@
         "start:tictactoe": "node --es-module-specifier-resolution=node ticTacToeStart.js",
         "start:helloworld": "node --es-module-specifier-resolution=node start.js",
         "start:server": "node server.js",
+        "start:tictactoe-server": "node tictactoeServer.js",
         "test": "jest",
         "test:dev": "jest --watch"
     },
@@ -17,6 +18,7 @@
         "prettier": "2.2.1"
     },
     "dependencies": {
-        "express": "^4.17.1"
+        "express": "^4.17.1",
+        "uuid": "^8.3.2"
     }
 }
