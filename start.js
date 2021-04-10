@@ -1,30 +1,26 @@
 const hw = require("./HelloWorld/helloWorld");
 const readline = require("readline");
-const axios = require("axios");
+const rl = readline.createInterface({
+    input: process.stdin,
+    output: process.stdout
+});
+
+async function promptUser(question) {
+    return new Promise((resolve, reject) => {
+        rl.question(question, (answer) => {
+            resolve(answer);
+        });
+    });
+}
 
 async function run() {
     // test module requires
     console.log(hw.helloWorld("hello world!"));
 
-    // test API request
-    await axios.get("http://localhost:3000/test").then(function response(res) {
-        console.log(res.data);
-    });
+    const input = await promptUser("Input a string...\n");
+    console.log(hw.helloWorld(input));
 
-    // test readline
-    const rl = readline.createInterface({
-        input: process.stdin,
-        output: process.stdout
-    });
-
-    // testing class requires
-    var myclass = new hw.testClass("my name", "is wes");
-    console.log(myclass.concat());
-
-    rl.question("Input a string...", (string) => {
-        console.log(`${hw.helloWorld(string)}`);
-        rl.close();
-    });
+    rl.close();
 }
 
 run();

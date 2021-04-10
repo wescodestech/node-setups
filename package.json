@@ -4,7 +4,7 @@
     "description": "Testing NodeJS Enviornment Setup",
     "scripts": {
         "start:tictactoe": "node --es-module-specifier-resolution=node ticTacToeStart.js",
-        "start:helloworld": "node --es-module-specifier-resolution=node start.js",
+        "start": "node --es-module-specifier-resolution=node start.js",
         "start:server": "node server.js",
         "start:tictactoe-server": "node tictactoeServer.js",
         "test": "jest",
